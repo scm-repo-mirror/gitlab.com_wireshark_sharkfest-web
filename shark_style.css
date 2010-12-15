@@ -67,13 +67,7 @@ a:hover{ color: #E9681D; text-decoration: underline; }
 .downloadButt:hover{ background-position: 0 -29px; }
 .downloadButt span{ display: none; }
 
-
-
-
-
-
-
-/* NAVIGATION - new, Dec 14 2010 */
+/* NAVIGATION */
 #primaryNav{ float: right; clear: both; display: block; margin: -25px 16px 0 0; }
 #primaryNav .item{ float: left; margin-right: 10px; }
 	#primaryNav .item.last{ margin-right: 0; clear: right; }
