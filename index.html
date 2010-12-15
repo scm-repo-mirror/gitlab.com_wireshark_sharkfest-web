@@ -1,10 +1,75 @@
-<html><head><title>Test</title></head>
-<body>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>SHARKFEST '11 • June 13-16, 2011 • Stanford University, Palo Alto, California</title>
 
-<div>Plain HTML</div>
-<?php
-    echo "<div>PHP</div>\n";
-?>
+<link rel="stylesheet" type="text/css" href="superfish.css" media="screen"/>
+<link href="shark_style.css" rel="stylesheet" type="text/css" />
+<!--[if lt IE 8.]>
+	<link rel="stylesheet" type="text/css" href="ie_lt8.css" media="screen"/>
+<![endif]-->
+<!--[if lt IE 7.]>
+	<link rel="stylesheet" type="text/css" href="ie_lt7.css" media="screen"/>
+<![endif]-->
+<script src="js/jquery-1.4.2.min.js" type="text/javascript"></script>
+<script type="text/javascript" src="js/superfish.js"></script>
+<script type="text/javascript" src="js/hoverIntent.js"></script>
+<script type="text/javascript">
+	// initialise plugins
+	$(document).ready(function() {
+		jQuery(function(){
+			jQuery('ul.sf-menu').superfish();
+		});
+	});
+</script>
+
+		
+</head>
+
+<body id="pageEvent">
+
+<div class="wrapper">
+<div id="header">
+  
+<?php include($_SERVER[DOCUMENT_ROOT] . "/header.html"); ?>
+	
+	
+
+</div>
+<div id="content">
+<div id="main" class="left">
+  <h1>4th Annual Sharkfest Open For Registration!</h1>
+  <p class="intro"><img src="assets/photos/sharky.png" alt="Early Bird Registration" width="200" height="200" class="left" />SHARKFEST is an annual gathering, instantiated in 2007, with the purpose of providing a forum for knowledge-sharing between the global Wireshark and Open Source development community and users of the world's most popular and widely-deployed network analyzer. Participants receive a rich educational experience, allowing all to extend their use of Wireshark and other Open Source tools to make the most of their data analysis experiences and existing network infrastructure.</p>
+  <h2>June 13-16, 2011 • Stanford University, Palo Alto, California</h2>
+  <h1 style="margin-top: 10px"><a href="documents/SharkFest_2011_Brochure.pdf" title="Sharkfest '11 Brochure"><img src="assets/photos/SharkFest_2011_Brochure_108.png" alt="Sharkfest '11 Brochure" width="108" height="140" class="right" /></a>Conference Brief</h1>
+  <p>Schedules, travel, lodging and sightseeing information for your excursion.</p>
+<p style="margin: 10px 0;"><a class="downloadButt" href="documents/SharkFest_2011_Brochure.pdf" title="Download Now"><span>DOWNLOAD NOW</span></a></p>
+<p style="margin: -5px 0; font-size: .7em;">&nbsp;&nbsp;1.5 MB Acrobat PDF</p>
+  <h3>Conference Registration</h3>
+  <p>$695 for the full 3 day event.<br />
+    <strong>$595 early bird (through February 15th, 2011)</strong><br />
+    Full-time staff and students from accredited educational institutions receive a 50% discount from registration fees. <br />
+Contact <a href="mailto:sharkfest@riverbed.com">sharkfest@riverbed.com</a> for a discount code to apply to on-line registration.  </p>
+  <p style="margin: 10px 0;"><a class="regButt" href="http://www.cacetech.com/products/catalog/" title="Register Now"><span>REGISTER NOW</span></a></p>
+  <h3>Sponsorship</h3>
+  <p>Interested in Sponsoring or Presenting at Sharkfest '11? Send us an email at <a href="mailto:sharkfest@riverbed.com">sharkfest@riverbed.com</a></p>
+<h3>Sharkfest Retrospective</h3>
+  <p>Visit the <a href="http://www.cacetech.com/sharkfest.10/" target="_blank">SHARKFEST '10</a>, <a href="http://www.cacetech.com/sharkfest.09/" target="_blank">SHARKFEST '09</a> and <a href="http://www.cacetech.com/SHARKFEST.08/" target="_blank">SHARKFEST '08</a> pages for session topics and presentations from previous events.</p>
+</div>
+<div id="side" class="right"> <a class="reg" href="http://www.cacetech.com/products/catalog/" title="Early Registration" ><span>Early Registration Now Open! Regular Price: $695.00 Early Bird Price: $595.00 Through February 15th, 2011</span></a>
+<img src="assets/panels/basics.jpg" width="234" height="300" alt="SHARKFEST 2011 EVENT BASICS  DATE: June 13-16, 2011 - LOCATION: Stanford University - Palo Alto, California" />
+<img src="assets/panels/social_media.png" alt="GET CONNECTED WITH SHARKFEST: LinkedIn, Facebook" width="234" height="110" border="0" usemap="#share" style="margin-top: 10px;" />
+<map name="share" id="share">
+  <area shape="rect" coords="54,41,105,92" href="http://www.linkedin.com/groups?viewMembers=&amp;gid=1802965&amp;sik=1291273800064" target="_blank" alt="Sharkfest LinkedIn Group" />
+  <area shape="rect" coords="131,42,183,93" href="http://www.facebook.com/pages/SHARKFEST-Wireshark-Network-Analysis-Conference/51502216870" target="_blank" alt="Sharkfest Facebook Page" />
+</map>
+</div>
+
+<div class="clear"></div>
+</div>
+
+<?php include($_SERVER[DOCUMENT_ROOT] . "/footer.html"); ?>
 
 </body>
 </html>
