@@ -69,6 +69,7 @@ a:hover{ color: #E9681D; text-decoration: underline; }
 .downloadButt span{ display: none; }
 
 .logo{margin: 0 20px 20px 0; }
+.time{float: right; }
 
 /* NAVIGATION */
 #primaryNav{ float: right; clear: both; display: block; margin: -25px 16px 0 0; }
