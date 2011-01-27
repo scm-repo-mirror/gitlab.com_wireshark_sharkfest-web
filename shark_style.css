@@ -46,6 +46,7 @@ h3{ font-size: .9em; color: #4067b3; margin: 10px 0 0 0; font-family:"Helvetica 
 p{ font-size: .8em; line-height: 1.4em; color: #474747; font-family:"Helvetica Neue", Helvetica, sans-serif; }
 .intro{ font-size: 1em; border-top: #4067b3 solid 1px; border-bottom: #4067b3 solid 1px; margin: 15px 0; padding: 10px; font-family:"Helvetica Neue", Helvetica, sans-serif; }
 li{ margin: 3px 0 0 18px;}
+hr{ height:1px;}
 
 a{ text-decoration: none; color: #003399; font-weight: normal; text-decoration: none; }
 a:hover{ color: #E9681D; text-decoration: underline; }
