@@ -38,7 +38,7 @@ body{ background: #FFF url(assets/images/page_back.png) 0 0 repeat-x; }
 #sub_title span{ display: none; }
 	
 #content{ background: #FFF url(assets/images/body_back934.png) center 0 no-repeat; padding: 20px 10px 20px 10px; margin: 1px 0 0 0; clear: both; min-height: 525px; width: 934px; border-left: 1px solid #9a9ca3; border-right: 1px solid #9a9ca3; }
-#main{ width: 660px; padding: 0 0 0 10px;}
+#main{ width: 660px; padding: 0 0 0 30px;}
 #side{ width: 234px; display: block; }
 #side img{ margin: 0 0 10px 0; }
 
