@@ -64,7 +64,7 @@ a:hover{ color: #E9681D; text-decoration: underline; }
 .reg:hover{ background-position: 0 -120px; }
 .reg span{ display: none; }
 
-.regButt{ width: 151px; height: 29px; display: block; background: transparent url(assets/buttons/register_now.png) 0 0 no-repeat; margin: 0 0 10px 0; }
+.regButt{ width: 151px; height: 29px; display: block; background: transparent url(assets/buttons/register_now.png) 0 0 no-repeat; margin: 10px 0; }
 .regButt:hover{ background-position: 0 -29px; }
 .regButt span{ display: none; }
 
