@@ -60,7 +60,7 @@ a:hover{ color: #E9681D; text-decoration: underline; }
 #footer a:hover{ color: #E9681D; text-decoration: underline; }
 
 /* OTHER */
-.reg{ width: 234px; height: 120px; display: block; background: transparent url(assets/panels/early_reg2.png) 0 0 no-repeat; margin: 0 0 10px 0; }
+.reg{ width: 234px; height: 120px; display: block; background: transparent url(assets/panels/early_reg2.png) 0 0 no-repeat; margin: 0 0 15px 0; }
 .reg:hover{ background-position: 0 -120px; }
 .reg span{ display: none; }
 
