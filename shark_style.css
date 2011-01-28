@@ -68,7 +68,7 @@ a:hover{ color: #E9681D; text-decoration: underline; }
 .regButt:hover{ background-position: 0 -29px; }
 .regButt span{ display: none; }
 
-.downloadButt{ width: 151px; height: 29px; display: block; background: transparent url(assets/buttons/download_now_grey.png) 0 0 no-repeat; margin: 10px 0 10px 0; }
+.downloadButt{ width: 151px; height: 29px; display: block; background: transparent url(assets/buttons/download_now_grey.png) 0 0 no-repeat; margin: 20px 0 20px 0; }
 .downloadButt:hover{ background-position: 0 -29px; }
 .downloadButt span{ display: none; }
 
