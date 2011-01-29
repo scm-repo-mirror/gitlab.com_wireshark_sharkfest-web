@@ -23,7 +23,23 @@
 		});
 	});
 </script>
-
+    <script type="text/javascript">
+        $(function() {
+            var offset = $("#follow").offset();
+            var topPadding = 15;
+            $(window).scroll(function() {
+                if ($(window).scrollTop() > offset.top) {
+                    $("#follow").stop().animate({
+                        marginTop: $(window).scrollTop() - offset.top + topPadding
+                    });
+                } else {
+                    $("#follow").stop().animate({
+                        marginTop: 0
+                    });
+                };
+            });
+        });
+    </script>
 		
 </head>
 
