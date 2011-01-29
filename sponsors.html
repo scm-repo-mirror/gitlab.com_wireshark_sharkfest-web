@@ -25,11 +25,11 @@
 </script>
     <script type="text/javascript">
         $(function() {
-            var offset = $("#sidebar").offset();
+            var offset = $("#follow").offset();
             var topPadding = 15;
             $(window).scroll(function() {
                 if ($(window).scrollTop() > offset.top) {
-                    $("#sidebar").stop().animate({
+                    $("#follow").stop().animate({
                         marginTop: $(window).scrollTop() - offset.top + topPadding
                     });
                 } else {
