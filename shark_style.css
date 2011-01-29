@@ -39,8 +39,8 @@ body{ background: #FFF url(assets/images/page_back.png) 0 0 repeat-x; }
 	
 #content{ background: #FFF url(assets/images/body_back934.png) center 0 no-repeat; padding: 20px 10px 20px 10px; margin: 1px 0 0 0; clear: both; min-height: 525px; width: 934px; border-left: 1px solid #9a9ca3; border-right: 1px solid #9a9ca3; }
 #main{ width: 660px; padding: 0 0 0 0px;}
-#side{ width: 234px; display: block; }
-#side img{ margin: 0 0 10px 0; position: fixed; }
+#side{ width: 234px; display: block; position: fixed; }
+#side img{ margin: 0 0 10px 0; }
 
 /* TYPOGRAPHY */
 h1{ font-size: 1.6em; color: #4067b3; font-family:"Helvetica Neue", Helvetica, sans-serif; margin: 10px 0 5px 0; }
