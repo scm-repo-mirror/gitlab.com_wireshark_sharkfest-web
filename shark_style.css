@@ -41,7 +41,7 @@ body{ background: #FFF url(assets/images/page_back.png) 0 0 repeat-x; }
 #main{ width: 660px; padding: 0 0 0 0px;}
 #side{ width: 234px; display: block; }
 #side img{ margin: 0 0 10px 0; }
-#follow{ position: fixed; }
+#follow{ position: fixed; margin-bottom: 150px; }
 
 /* TYPOGRAPHY */
 h1{ font-size: 1.6em; color: #4067b3; font-family:"Helvetica Neue", Helvetica, sans-serif; margin: 10px 0 5px 0; }
