@@ -1,42 +1,86 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
 <head>
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-<title>CACE Technologies - Sharkfest &#8217;10 &#8212; June 14th &#8212; 17th, 2010 &#8212; Stanford University</title>
-<link rel="stylesheet" type="text/css" href="/assets/css/style.css" media="screen" />
-<link rel="stylesheet" type="text/css" href="/assets/css/print.css" media="print" />
-<!--[if lte IE 6]>
-  <script language="JavaScript" type="text/javascript" src="/scripts/sfhover.js"></script>
- <script language="JavaScript" type="text/javascript" src="/scripts/unitpngfix.js"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>SHARKFEST '10 Retrospective</title>
+
+<link rel="stylesheet" type="text/css" href="/superfish.css" media="screen"/>
+<link href="../shark_style.css" rel="stylesheet" type="text/css" />
+<!--[if lt IE 8.]>
+	<link rel="stylesheet" type="text/css" href="/ie_lt8.css" media="screen"/>
 <![endif]-->
-<script  type="text/javascript" language="JavaScript" src="/scripts/sifr.js"></script>
-<script language="JavaScript" src="/scripts/extjs.js" type="text/javascript"></script>
-<script language="JavaScript" src="/scripts/site.js" type="text/javascript"></script>
+<!--[if lt IE 7.]>
+	<link rel="stylesheet" type="text/css" href="/ie_lt7.css" media="screen"/>
+<![endif]-->
+<script src="/js/jquery-1.4.2.min.js" type="text/javascript"></script>
+<script type="text/javascript" src="/js/superfish.js"></script>
+<script type="text/javascript" src="/js/hoverIntent.js"></script>
+<script type="text/javascript">
+	// initialise plugins
+	$(document).ready(function() {
+		jQuery(function(){
+			jQuery('ul.sf-menu').superfish();
+		});
+	});
+</script>
+    <script type="text/javascript">
+        $(function() {
+            var offset = $("#follow").offset();
+            var topPadding = 15;
+            $(window).scroll(function() {
+                if ($(window).scrollTop() > offset.top) {
+                    $("#follow").stop().animate({
+                        marginTop: $(window).scrollTop() - offset.top + topPadding
+                    });
+                } else {
+                    $("#follow").stop().animate({
+                        marginTop: 0
+                    });
+                };
+            });
+        });
+    </script>
+		
 </head>
-<body class="about">
-<div id="wrapper">
-  <div id="header">
-    <?php include($_SERVER[DOCUMENT_ROOT] . "/navigation.html"); ?>
-  </div>
-  <div id="content"><!--<img src="/assets/photos/sharkfest09_banner.jpg" class="feature_image" alt="Sharkfest &#8217;09, Stanford California" width="656" height="200" /> -->
-    <div class="breadcrumbs"> <a href="/">Home</a> &gt; Sharkfest &#8217;10</div>
-    <!--CONTENT --> 
-    <!-- Pages with Content Area Photos need <body class="photo">, <div class="breadcrumbs_photo"> and <div class="included_content"></div> around the included body content -->
-    <div class="included_content">
-      <h2>SHARKFEST Wireshark  Developer and User Conference</h2>
-      <p>June 14th - 17th, 2010</p>
-      <p>Stanford University  |  Palo Alto, California</p>
+
+<body id="pageRetrospective">
+
+<div class="wrapper">
+<div id="header">
+  
+<?php include($_SERVER[DOCUMENT_ROOT] . "/header.html"); ?>
+	
+	
+
+</div>
+<div id="content">
+<div id="main" class="left">
+
+
+    <h1>SHARKFEST '10</h1>
+      <h3>June 14th - 17th, 2010<br />
+      Stanford University  |  Palo Alto, California</h3>
+<p><a href="SharkFest_2010_Brochure.pdf">2010 Conference Brochure &#187;</a></p>
+      <p><a href="SHARKFEST10_Conf_Sched_60110.pdf">2010 Full Conference Schedule &#187;</a></p>
       
-      <p><a href="SharkFest_2010_Brochure.pdf" target="_blank"><img src="/assets/images/pdf.gif" alt="Acrobat PDF" width="16" height="16" align="absmiddle" class="pdf_icon" />2010 Conference Brochure &#187;</a></p>
-      <p><a href="SHARKFEST10_Conf_Sched_60110.pdf" target="_blank"><img src="/assets/images/pdf.gif" alt="Acrobat PDF" width="16" height="16" align="absmiddle" class="pdf_icon" />2010 Full Conference Schedule &#187;</a></p>
-      
-      <h2>SHARKFEST '10 is Over</h2>
-     <!--<div class="ProdLogo"><img height="150" alt="Sharkfest 2010" src="/sharkfest.10/SharkFest-2010-Logo1-150x150.png" width="150" /></div>  --><p> Another SHARKFEST has come and gone, and we thank each participant, sponsor,
+<h2>SHARKFEST '10 is Over</h2>
+     <p> Another SHARKFEST has come and gone, and we thank each participant, sponsor,
         presenter, keynote speaker, coordinator, caterer, staff and general support
         person for making this a successful, richly educational event once again. All
         session presentations are available from this page, and recordings of many
-        sessions can be found at <a href="http://www.lovemytool.com/blog/sharkfest/">www.lovemytool.com</a>.</p>
-     <h2>Post Fest Reviews and Press</h2>
+        sessions can be found at <a href="http://www.lovemytool.com/blog/sharkfest/">www.lovemytool.com</a></p>
+        <h2>Find us on Facebook and LinkedIn</h2>
+
+<p>
+SHARKFEST can be found on
+<a href="http://www.facebook.com/pages/SHARKFEST-Wireshark-Network-Analysis-Conference/51502216870">Facebook as a 'Page'</a>
+and
+<a href="http://www.linkedin.com/groups?gid=1802965&trk=anetsrch_name&goback=.gdr_1235155791133_1">LinkedIn as a 'Group'</a>.
+<br />
+Note that only your Facebook 'friends' or LinkedIn 'connections' will
+have access to your full profile. Joining these forums will not provide all
+those who join with this access. </p>
+<h2>Post Fest Reviews and Press</h2>
      <ul>
        <li><a href="http://www.lovemytool.com/blog/sharkfest/">Love My Tool</a>      </li>
      </ul>
@@ -45,14 +89,14 @@
         <li>Joke Snelders <a href="http://www.facebook.com/album.php?aid=182664&amp;id=51502216870" target="_blank">photos</a>.</li>
       </ul>
     <h2>Presentations</h2>
-      <p> The following presentations are available. More will be added as time goes on. </p>
-      <h3>Keynote</h3>
-      <ul>
-        <li><a href="Key-2_Saal Reading the Traffic - Learning Behavior from Watching Bits.pdf">Key-1 (Saal) Reading the Traffic: Learning Behavior from Watching Bits</a></li>
+    <p> The following presentations are available. More will be added as time goes on. </p>
+      <h2>Keynote</h2>
+    <ul>
+      <li><a href="Key-2_Saal Reading the Traffic - Learning Behavior from Watching Bits.pdf">Key-1 (Saal) Reading the Traffic: Learning Behavior from Watching Bits</a></li>
       </ul>
-<h3>Basic Track</h3>
+    <h2>Basic Track</h2>
 <ul>
-        <li><a href="B-1_Bardwell-Secrets_Revealed-PART_1.pdf">B-1 (Bardwell) 802.11 Secrets Revealed – Part 1: RF Signal Propagation</a></li>
+      <li><a href="B-1_Bardwell-Secrets_Revealed-PART_1.pdf">B-1 (Bardwell) 802.11 Secrets Revealed – Part 1: RF Signal Propagation</a></li>
         <li><a href="B-2_Tompkins Analyzing TCPIP Networks with Wireshark.pdf">B-2 (Tompkins) Analyzing TCPIP Networks with Wireshark</a></li>
         <li><a href="B-3_Patterson Where NetFlow and Packet Capture Complement Each Other.ppt">B-3 (Patterson) Where NetFlow and Packet Capture Complement Each Other</a></li>
         <li><a href="B-4_Carrell_Network_Access_Security-Broken_Now_What.pdf">B-4 (Carrell) Network Access Security – It's Broken, Now What?</a></li>
@@ -65,10 +109,10 @@
         <li><a href="B-9_Bardwell-Secrets_Revealed-PART_2.pdf">B-9 (Bardwell) 802.11 Secrets Revealed – Part 2: Bit Transmission &amp; Channel Capacity</a></li>
         <li><a href="B-10_Bongertz Wireshark vs. the Cloud.pdf">B-10 (Bongertz) Wireshark vs. &quot;the Cloud&quot;</a></li>
         <li><a href="B-11_Bae Basic TCPIP Analysis.ppt">B-11 (Bae) Basic TCP/IP Analysis</a></li>
-      </ul>
-<h3>Advanced Track</h3>
+    </ul>
+<h2>Advanced Track</h2>
 <ul>
-        <li><a href="A-1_Bae Stump the Expert! Packet Trace Whispering.ppt">A-1 (Bae) Stump the Expert! Packet Trace Whispering</a></li>
+      <li><a href="A-1_Bae Stump the Expert! Packet Trace Whispering.ppt">A-1 (Bae) Stump the Expert! Packet Trace Whispering</a></li>
         <li><a href="A-2_Belcher Advanced Threat Intelligence and Session Analysis.pptx">A-2 (Belcher) Advanced Threat Intelligence and Session Analysis</a></li>
         <li><a href="A-3_Walberg VoIP Troubleshooting.ppt">A-3 (Walberg) VoIP Troubleshooting</a></li>
         <li><a href="A-4_Desai Visibility into the DMZ with Wireshark.pdf">A-4 (Desai) Visibility into the DMZ with Wireshark</a></li>
@@ -81,8 +125,8 @@
         <li><a href="A-10_Leutert WLAN 802.11n MIMO Analysis.pdf">A-10 (Leutert) WLAN 802.11n MIMO Analysis</a></li>
         <li><a href="A-11_Chappell HANDS-ON LAB- Death of a Network - Identify the Hidden Cause of Crappy Netwokr Performance.pdf">A-11 (Chappell) HANDS-ON LAB- Death of a Network: Identify the Hidden<br />
         Cause of Crappy Network Performance</a></li>
-      </ul>
-<h3>Developer Track</h3>
+    </ul>
+<h2>Developer Track</h2>
       <ul>
         <li><a href="D-1_Combs Basic Dissector Development.pdf">D-1 (Combs) Basic Dissector Development</a></li>
         <li><a href="D-2_Chung A Variety of Ways to Capture and Analyze Packets.pdf">D-2 (Chung) A Variety of Ways to Capture and Analyze Packets</a></li>
@@ -96,55 +140,18 @@
         <li><a href="D-9_Sanders Using Specialized Network Adapters to Improve A ccuracy of Network Analysis in Highly-Utlized Networks.pdf">D-9 (Sanders) Using Specialized Network Adapters to Improve Accuracy of<br />
         Network Analysis in Highly-Utlized Networks</a></li>
         <li><a href="D-10_LDegioanni To the Terabyte and Beyond.ppt">D-10 (Degioanni) To the Terabyte and Beyond</a></li>
-      </ul>
-      <h3>Join the SHARKFEST Conversation! Find us on Facebook and LinkedIn</h3>
-      <p> SHARKFEST can be found on <a href="http://www.facebook.com/pages/SHARKFEST-Wireshark-Network-Analysis-Conference/51502216870">Facebook as a ‘Page’</a> and <a href="http://www.linkedin.com/groups?gid=1802965&amp;trk=anetsrch_name&amp;goback=.gdr_1235155791133_1">LinkedIn as a ‘Group’</a>. </p>
-      <p>Note that only your Facebook ‘friends’ or LinkedIn ‘connections’ will
-        have access to your full profile. Joining these forums will not provide all
-        those who join with this access.</p>
-      <h3>Sharkfest Retrospective</h3>
-      <p>Visit the <a href="/sharkfest.09/">SHARKFEST '09</a> page for session topics and presentations from
-        last years event.
-      <p>Visit the <a href="/SHARKFEST.08/">SHARKFEST '08</a> page for session topics and presentations from
-        our inaugural event. 
-        <!--END CONTENT --> 
-    </div>
-    </p>
-  </div>
-  <div id="sidebar">
-    <h2 class="topHeading_sharkfest">Sponsors</h2>
-    <p class="sharkfest_logos"><a href="http://www.wiresharktraining.com/" target="new"><img src="/sharkfest.09/WSU_Blueglow_URL_copy.png" alt="Wireshark University" width="179" height="69" /></a>
-    <p class="sharkfest_logos"><a href="http://www.dual-comm.com/" target="_blank"><img src="DualComm_Logo_SharkFest10.gif" alt="DualComm" width="220" height="81" /></a></p>
-    <p class="sharkfest_logos"><a href="http://www.endace.com/" target="new"><img src="/sharkfest.10/Endace_logo.gif" alt="Endace" width="220" height="45" /></a>
-    <p class="sharkfest_logos"><a href="http://www.gigamon.com/" target="_blank"><img src="Gigamon_logo_2010.gif" alt="Gigamon" width="160" height="106" /></a></p>
-    <p class="sharkfest_logos"><a href="http://www.lovemytool.com/" target="new"><img src="/sharkfest.09/lovemytool_logo.gif" alt="LoveMyTool" width="150" height="67" /></a>
-    <p></p>
-    <p class="sharkfest_logos"><a href="http://www.mudynamics.com/" target="new"><img src="/sharkfest.10/Mu_logo.jpg" alt="Mu Dynamics" width="145" height="27" /></a>
-    <p class="sharkfest_logos"><a href="http://www.napatech.com/" target="new"><img src="NapatechLogo.png" alt="Napatech" width="186" height="33" style="margin: 10px 0 0 0;" /></a>
-    <p class="sharkfest_logos"><a href="http://www.netwitness.com/" target="_blank"><img src="NetWitness-logo.gif" alt="NetWitness" /></a></p>
-    <p class="sharkfest_logos"><a href="http://www.networkcritical.com/" target="new"><img src="/sharkfest.09/Network_Critical_230.png" alt="Network Critical" width="230" height="43" /></a></p>
-    <p class="sharkfest_logos"><a href="http://www.plixer.com/" target="new"><img src="/sharkfest.09/logo_plixer.gif" alt="plixer International" width="223" height="92" /></a></p>
-    <p class="sharkfest_logos"><a href="http://www.soleranetworks.com/" target="new"><img src="/sharkfest.10/soleralogo_sm.jpg" alt="Solera Networks" width="158" height="27" /></a></p>
-    <!--<p class="sharkfest_logos"><a href="http://netoptics.com/" target="new"><img src="/sharkfest.09/NetOptics_204_72.png" alt="NetOptics" width="204" height="72" /></a>
-	
-	<p class="sharkfest_logos"><a href="http://www.inacon.de/protocolhelp/" target="new"><img src="/sharkfest.09/inacon_logo_180px.png" alt="INACON" width="180" height="155" /></a> --> 
-    
-    <!--<p class="sharkfest_logos"><a href="http://www.yr20.com/" target="new"><img src="/sharkfest.09/YR20_135.png" alt="YR20" width="135" height="78" /></a>
-	<p class="sharkfest_logos"><a href="http://anuesystems.com/" target="new"><img src="/sharkfest.09/anue_logo_170.png" alt="Anue" width="170" height="88" /></a> --> 
-  </div>
-  <div id="footer">
-    <?php include($_SERVER[DOCUMENT_ROOT] . "/footer.html"); ?>
-  </div>
+    </ul>
 </div>
-<script type="text/javascript">
-if(typeof sIFR == "function"){
-    sIFR.replaceElement("h1", named({sFlashSrc: "/meta_medium.swf", sColor: "#4D3427", sWmode: 'transparent'}));
-	sIFR.replaceElement("h2", named({sFlashSrc: "/meta_medium.swf", sColor: "#4D3427", sWmode: 'transparent'}));
-	sIFR.replaceElement("h3", named({sFlashSrc: "/meta_medium.swf", sColor: "#4D3427", sWmode: 'transparent'}));
-	sIFR.replaceElement("h4", named({sFlashSrc: "/meta_medium.swf", sColor: "#4D3427", sWmode: 'transparent'}));
-	sIFR.replaceElement("h5", named({sFlashSrc: "/meta_bold.swf", sColor: "#4D3427", sWmode: 'transparent'}));
-};
-</script>
-<?php include($_SERVER[DOCUMENT_ROOT] . "/navigation_sub.html"); ?>
+<div id="side" class="right"> 
+
+<?php include($_SERVER[DOCUMENT_ROOT] . "/side_panel.html"); ?>
+
+</div>
+
+<div class="clear"></div>
+</div>
+
+<?php include($_SERVER[DOCUMENT_ROOT] . "/footer.html"); ?>
+
 </body>
 </html>
