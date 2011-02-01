@@ -1,55 +1,90 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en"><head>
-<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
-<!-- Created: 2009-03-27 -->
-<title>CACE Technologies - Sharkfest '08</title>
-<link rel="stylesheet" type="text/css" href="/assets/css/style.css" media="screen" />
-<link rel="stylesheet" type="text/css" href="/assets/css/print.css" media="print" />
-<!--[if lte IE 6]>
-  <script language="JavaScript" type="text/javascript" src="/scripts/sfhover.js"></script>
- <script language="JavaScript" type="text/javascript" src="/scripts/unitpngfix.js"></script>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>SHARKFEST '08 Retrospective</title>
+
+<link rel="stylesheet" type="text/css" href="/superfish.css" media="screen"/>
+<link href="../shark_style.css" rel="stylesheet" type="text/css" />
+<!--[if lt IE 8.]>
+	<link rel="stylesheet" type="text/css" href="/ie_lt8.css" media="screen"/>
 <![endif]-->
-<script  type="text/javascript" language="JavaScript" src="/scripts/sifr.js"></script>
-
-<script language="JavaScript" src="/scripts/extjs.js" type="text/javascript"></script>
-<script language="JavaScript" src="/scripts/site.js" type="text/javascript"></script>
-
+<!--[if lt IE 7.]>
+	<link rel="stylesheet" type="text/css" href="/ie_lt7.css" media="screen"/>
+<![endif]-->
+<script src="/js/jquery-1.4.2.min.js" type="text/javascript"></script>
+<script type="text/javascript" src="/js/superfish.js"></script>
+<script type="text/javascript" src="/js/hoverIntent.js"></script>
+<script type="text/javascript">
+	// initialise plugins
+	$(document).ready(function() {
+		jQuery(function(){
+			jQuery('ul.sf-menu').superfish();
+		});
+	});
+</script>
+    <script type="text/javascript">
+        $(function() {
+            var offset = $("#follow").offset();
+            var topPadding = 15;
+            $(window).scroll(function() {
+                if ($(window).scrollTop() > offset.top) {
+                    $("#follow").stop().animate({
+                        marginTop: $(window).scrollTop() - offset.top + topPadding
+                    });
+                } else {
+                    $("#follow").stop().animate({
+                        marginTop: 0
+                    });
+                };
+            });
+        });
+    </script>
+		
 </head>
-<body class="about">
-<div id="wrapper">
+
+<body id="pageRetrospective">
+
+<div class="wrapper">
 <div id="header">
-<?php include($_SERVER[DOCUMENT_ROOT] . "/navigation.html"); ?>
+  
+<?php include($_SERVER[DOCUMENT_ROOT] . "/header.html"); ?>
+	
+	
+
 </div>
-
 <div id="content">
-<div class="breadcrumbs">
-<a href="/">Home</a> &gt; Sharkfest '08</div>
+<div id="main" class="left">
 
-<h2>Sharkfest '08 is Over<br />
-</h2>
-<div style="float: right; margin-left: 10px;"><img src="/assets/legacy_images/sharkfest08.gif" alt="SHARKFEST'08" /></div>
+<h1>Sharkfest '08</h1>
+<div style="float: right; margin-left: 10px;"></div>
 
-<p>March 31st - April 2nd, 2008 <br />
-Foothill College  |  Los Altos Hills, California</p>
+<h3>March 31st - April 2nd, 2008 <br />
+  Foothill College  |  Los Altos Hills, California</h3>
 
 
 
-<h3>A Word of Thanks</h3>
+<h2>A Word of Thanks</h2>
 
    <p> CACE Technologies would like to thank all of the SHARKFEST attendees,
     presenters, and supporters for helping to create a great conference.
     See you next year!</p>
 
-    <!--
-  <ul class="plain">
+<h2>Find us on Facebook and LinkedIn</h2>
 
-    <li><a href="Sharkfest08_MediaAlert31FINAL.pdf">Latest press release (PDF, updated Feb 22)</a>
+<p>
+SHARKFEST can be found on
+<a href="http://www.facebook.com/pages/SHARKFEST-Wireshark-Network-Analysis-Conference/51502216870">Facebook as a 'Page'</a>
+and
+<a href="http://www.linkedin.com/groups?gid=1802965&trk=anetsrch_name&goback=.gdr_1235155791133_1">LinkedIn as a 'Group'</a>.
+</p>
 
-  </ul>
-  -->
+<p>Note that only your Facebook 'friends' or LinkedIn 'connections' will
+have access to your full profile. Joining these forums will not provide all
+those who join with this access.</p>
 
 
-<h3>Presentations</h3>
+    <h2>Presentations</h2>
  <p> The following presentation slides are currently available:</p>
 
   <ul>
@@ -90,7 +125,7 @@ Foothill College  |  Los Altos Hills, California</p>
 
   </ul>
 
-  <h3>Links</h3>
+  <h2>Links</h2>
 
   <ul>
 
@@ -101,47 +136,25 @@ Foothill College  |  Los Altos Hills, California</p>
 
   </ul>
 
-  <h3>Pictures</h3>
+  <h2>Pictures</h2>
 
   <ul>
 
     <li><a href="http://sharkfest08.snapfish.com/snapfish">Snapfish</a> (account required)</li>
 
   </ul>
+ 
 </div>
-  
-<div id="sidebar">
+<div id="side" class="right"> 
 
-<h2 class="topHeading_sharkfest">News and Events</h2>
-
-<p class="sharkfest_logos"><a href="http://www.netqos.com/" target="new"><img src="netqos_sm.jpg" alt="NetQos" width="150" height="42" vspace="20" border="0" /></a></p>
-<p class="sharkfest_logos"><a href="http://www.executrain.com/" target="new"><img src="ExecuTrain_sm.jpg" alt="ExecuTrain" width="158" height="44" vspace="20" border="0" /></a></p>
-<p class="sharkfest_logos"><a href="http://www.lovemytool.com/" target="new"><img src="lovemytool_logo.gif" alt="LoveMyTool" width="150" height="67" vspace="20" border="0" /></a>
-<p class="sharkfest_logos"><a href="http://www.packettrap.com/" target="new"><img src="PTlogo_sm.jpg" alt="PacketTrap Networks" width="155" height="33" vspace="20" border="0" /></a>
-<p class="sharkfest_logos"><a href="http://www.criticaltap.com/" target="new"><img src="NClogo_sm.jpg" alt="Network Critical" width="156" height="47" vspace="20" border="0" /></a></p>
-<p class="sharkfest_logos"><a href="http://www.gigamon.com/" target="new"><img src="gigalogo_sm.jpg" alt="Gigamon Systems LLC" width="148" height="68" vspace="20" border="0" /></a></p>
-<p class="sharkfest_logos"><a href="http://www.soleranetworks.com/" target="new"><img src="soleralogo_sm.jpg" alt="Solera Networks" width="158" height="27" vspace="20" border="0" /></a></p>
-<p class="sharkfest_logos"><a href="http://www.vpoinc.com/" target="new"><img src="VPOlogo_sm.jpg" alt="Virtual Press Office" width="158" height="39" vspace="20" border="0" /></a></p>
-
-
+<?php include($_SERVER[DOCUMENT_ROOT] . "/side_panel.html"); ?>
 
 </div>
 
-<div id="footer">
+<div class="clear"></div>
+</div>
+
 <?php include($_SERVER[DOCUMENT_ROOT] . "/footer.html"); ?>
-</div>
-</div>
 
-<script type="text/javascript">
-if(typeof sIFR == "function"){
-    sIFR.replaceElement("h1", named({sFlashSrc: "/meta_medium.swf", sColor: "#4D3427", sWmode: 'transparent'}));
-	sIFR.replaceElement("h2", named({sFlashSrc: "/meta_medium.swf", sColor: "#4D3427", sWmode: 'transparent'}));
-	sIFR.replaceElement("h3", named({sFlashSrc: "/meta_medium.swf", sColor: "#4D3427", sWmode: 'transparent'}));
-	sIFR.replaceElement("h4", named({sFlashSrc: "/meta_medium.swf", sColor: "#4D3427", sWmode: 'transparent'}));
-	sIFR.replaceElement("h5", named({sFlashSrc: "/meta_bold.swf", sColor: "#4D3427", sWmode: 'transparent'}));
-};
-</script>
-
-<?php include($_SERVER[DOCUMENT_ROOT] . "/navigation_sub.html"); ?>
 </body>
 </html>
